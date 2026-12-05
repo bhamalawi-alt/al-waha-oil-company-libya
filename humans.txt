@@ -1,0 +1,10 @@
+/* TEAM */
+Design & development: Vellox Studio
+Site: https://www.velloxstudio.com/
+Location: Libya
+
+/* SITE */
+Client: Waha Oil Company
+Standards: HTML5, CSS3
+Components: GSAP, ScrollTrigger, Lenis
+Fonts: Bahij TheSansArabic, Montserrat
